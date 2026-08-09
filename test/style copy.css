@@ -1,0 +1,182 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.control {
+    width: 100%;
+    height: auto;
+    /* background-image: url(PIC/background.jpg);
+        background-repeat: no-repeat;
+        background-size: cover; */
+    font-family: sans-serif;
+}
+
+/* Navbar */
+.cusNavbar {
+    width: 100%;
+    height: auto;
+    background-color: white;
+    overflow: hidden;
+    position: sticky;
+    top: 0;
+
+    display: flex;
+    justify-content: space-between;
+    z-index: 100;
+    flex-wrap: wrap;
+}
+
+.cusMenu {
+    width: 30%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cusMenu ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 0 !important;
+    padding-bottom: 0 !important;
+    margin: 0 !important;
+}
+
+.cusMenu a {
+    display: block;
+    padding: 15px 6px;
+    text-decoration: none;
+    color: rgb(24, 24, 24);
+    font-size: 18px;
+    transition: all 0.3s;
+}
+
+.cusMenu a:hover {
+    background-color: rgb(214, 214, 214);
+}
+
+.logo {
+    width: 20%;
+    /* height: 100%; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo img {
+    width: 200px;
+}
+
+.search {
+    width: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 15px;
+}
+
+.search input {
+    padding: 5px 13px;
+    border-radius: 5px;
+    width: 200px;
+    border: none;
+    background-color: rgb(201, 202, 202);
+}
+
+.search input:focus {
+    outline: none;
+    border: none;
+    box-shadow: 0 0 5px 0.5px rgb(94, 94, 139);
+}
+
+.search img {
+    width: 30px;
+    transition: all 0.3s;
+}
+.search img:hover {
+    filter: brightness(60%);
+}
+
+.search span {
+    font-size: 30px;
+}
+
+.under-nav {
+    width: 100%;
+    height: auto;
+    background-color: rgb(28, 28, 134);
+    color: white;
+    
+    padding-top: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ================= CSS ធម្មតាសម្រាប់ Desktop ================= */
+
+.menu-toggle-checkbox, .menu-icon {
+    display: none; /* លាក់ Icon និង Checkbox លើ Desktop */
+}
+
+.cusNavbar {
+    position: relative;
+}
+
+/* ================= CSS សម្រាប់ Phone / Responsive (<= 768px) ================= */
+@media (max-width: 1200px) {
+
+    /* ១. បង្ហាញ Menu Icon លើ Phone */
+    .menu-icon {
+        display: flex;
+        align-items: center;
+        cursor: pointer;
+        font-size: 30px;
+        order: 1; /* តម្រៀបមកខាងឆ្វេង */
+    }
+
+    .logo {
+        order: 2; /* Logo នៅកណ្តាល */
+        width: auto;
+    }
+
+    .search {
+        order: 3; /* Search / Icons នៅខាងស្តាំ */
+        width: auto;
+    }
+
+    /* ២. រៀបចំ Menu ឱ្យរត់ចុះក្រោម និងលាក់វាទុកសិន */
+    .cusMenu {
+        order: 4;
+        width: 100%;
+        max-height: 0;           /* កម្ពស់ 0 (លាក់ Menu) */
+        overflow: hidden;        /* លាក់ខ្លឹមសារខាងក្នុង */
+        transition: max-height 0.4s ease-out; /* Slide Animation ពេលបើក/បិទ */
+        background-color: #f9f9f9;
+    }
+
+    .cusMenu ul {
+        flex-direction: column;  /* ឱ្យរត់ជាជួរឈរចុះក្រោម */
+        width: 100%;
+    }
+
+    .cusMenu ul li {
+        border-bottom: 1px solid #eee;
+    }
+
+    .cusMenu a {
+        padding: 12px 20px;
+    }
+
+    .under-nav {
+        order: 5;
+    }
+
+    /* ៣. ពេលចុចលើ Icon (Tick Checkbox) ឱ្យបង្ហាញ Menu ចុះក្រោម */
+    .menu-toggle-checkbox:checked ~ .cusMenu {
+        max-height: 300px; /* បើកបង្ហាញ Menu (អាចសារេតាមចំនួន Item) */
+    }
+}

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        /* ១. រៀបចំ Navbar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #333;
+            padding: 10px 20px;
+            position: relative;
+        }
+
+        .logo { color: white; font-weight: bold; order: 2; }
+
+        /* ២. លាក់ Checkbox មិនឱ្យឃើញ */
+        #menu-btn {
+            display: none;
+        }
+
+        /* ៣. ធ្វើ Label ឱ្យចេញជារាងប៊ូតុង */
+        .btn-toggle {
+            order: 1;
+            background: #555;
+            color: white;
+            padding: 8px 15px;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        /* ៤. លាក់ Menu ទុកជាមុន */
+        .my-menu {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            width: 100%;
+            background-color: #444;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+        }
+
+        .my-menu a {
+            display: block; /* ឱ្យរត់ចុះក្រោមមួយៗ */
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+            border-bottom: 1px solid #555;
+        }
+
+        .my-menu a:hover { background-color: #666; }
+
+        /* ៥. គន្លឹះ Pure CSS: ពេល Checkbox ត្រូវគេ Tick (Checked) ឱ្យបង្ហាញ Menu */
+        #menu-btn:checked ~ .my-menu {
+            max-height: 300px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="logo">My Logo</div>
+
+        <!-- Checkbox សម្រាប់ទាញ Status បើក/បិទ -->
+        <input type="checkbox" id="menu-btn">
+
+        <!-- Label ដើរតួជាប៊ូតុងចុច (ភ្ជាប់ទៅ id="menu-btn") -->
+        <label for="menu-btn" class="btn-toggle">☰ Menu</label>
+
+        <!-- Menu ដែលត្រូវលោតចុះក្រោម -->
+        <div class="my-menu">
+            <a href="#">Home</a>
+            <a href="#">Phone</a>
+            <a href="#">Laptop</a>
+            <a href="#">Contact</a>
+        </div>
+    </div>
+
+</body>
+</html>
