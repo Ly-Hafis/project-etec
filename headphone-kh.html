@@ -1,0 +1,1266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>កាស</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="product-banner.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bokor&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Noto+Sans+Khmer:wght@100..900&family=Oswald:wght@200..700&family=Playwrite+NZ:wght@100..400&family=Roboto+Slab:wght@100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- google icon -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    
+    <!-- bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- AOS animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<style>
+    /* navbar */
+    .cusNavbar {
+        font-family: khmer os battambang;
+    }
+
+    .search input::placeholder {
+        font-size: 13px;
+    }
+
+    /* ====================
+        service-feature
+    ======================*/
+    .service-feature > div{
+        font-family: Khmer os battambang;
+    }
+
+
+    /* product */
+    .product .price-btn,
+    .my-btn,
+    .favorite {
+        font-family: khmer os battambang;
+    }
+
+    .favorite {
+        right: 25%;
+    }
+
+    /* footer */
+    .my-footer {
+        font-family: khmer os battambang;
+    }
+
+    /* tablet */
+    @media(min-width:768px) and (max-width:1200px) {
+        .service-feature{
+            flex-wrap: wrap;
+            justify-content: flex-start;
+            gap: 10px;
+        }
+        .service-feature > div{
+           /* background-color: aquamarine; */
+           justify-content: flex-start;
+           padding-left: 5px;
+           width: 30%;
+           line-height: 16px;
+        }
+        
+        /* product */
+        .favorite {
+            right: 27%;
+        }
+
+    }
+    @media(max-width:768px) and (min-width:576px){
+        /* service */
+        .service-feature{
+            justify-content: flex-start;
+            gap: 10px;
+        }
+        .service-feature > div{
+           /* background-color: aquamarine; */
+           justify-content: flex-start;
+           padding-left: 5px;
+           width: 30%;
+           line-height: 16px;
+        }
+    }
+    /* smart phone */
+    @media(max-width:576px) {
+
+        /* product */
+        .product .my-btn button {
+            padding: 7px 18px;
+            border-radius: 10px;
+        }
+        .favorite {
+            right: 26%;
+        }
+        .service-feature > div{
+            width: 45%;
+        }
+    }
+</style>
+
+<body>
+    <a id="top"></a>
+    <div class="scroll">
+        <a href="#top"><i class="bi bi-chevron-double-up"></i></a>
+    </div>
+
+    <div class="control">
+        <div class="container">
+            <div class="cusNavbar">
+                <!-- Icon menu responsive -->
+                <input type="checkbox" id="menu-toggle" class="menu-toggle-checkbox">
+                <label for="menu-toggle" class="menu-icon">
+                    <i class="bi bi-list"></i>
+                </label>
+
+                <!-- Menu -->
+                <div class="cusMenu">
+                    <ul>
+                        <li><a href="index-kh.html">ទំព័រដើម</a></li>
+                        <li><a href="phone-kh.html">ទូរស័ព្ទ</a></li>
+                        <li><a href="laptop-kh.html">កំព្យូទ័រ</a></li>
+                        <li><a href="headphone-kh.html">កាស</a></li>
+                        <li><a href="contact-kh.html">ទំនាក់ទំនង</a></li>
+                    </ul>
+                </div>
+
+                <!-- logo -->
+                <div class="logo">
+                    <img src="PIC/logo2.png" alt="">
+                </div>
+
+                <!-- search & translate -->
+                <div class="search">
+                    <div class="btn-search">
+                        <i class="bi bi-search"></i>
+                    </div>
+                    <input type="search" placeholder="ស្វែងរកនៅទីនេះ">
+                    <a href="" style="display: flex; align-items: end; text-decoration: none; color: black;">
+                        <span class="material-symbols-outlined">
+                            notifications
+                        </span>
+                    </a>
+                    <a href="headphone-kh.html">
+                        <img src="PIC/Cambodia flag.jpg" alt="">
+                    </a>
+                    <a href="headphone.html">
+                        <img src="PIC/England flag.jpg" alt="">
+                    </a>
+                </div>
+
+                <!-- under-menu-->
+                <div class="under-nav">
+                    <h6>ឧបករណ៍បច្ចេកវិទ្យាទំនើបៗ សម្រាប់អ្នក</h6>
+                </div>
+            </div>
+
+
+            
+            <!-- ============
+            ​​​​​  product-banner
+             =============== -->
+            <div class="product-banner" data-aos="fade" dura data-aos-duration="3000">
+                <div class="hero-banner">
+                    <div id="carouselExampleIndicators" class="carousel slide">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+                                class="active" aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                                aria-label="Slide 2"></button>
+                            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                                aria-label="Slide 3"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="banner/jbl.jpeg" class="d-block w-100" alt="...">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="banner/airpode.jpeg" class="d-block w-100" alt="...">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="banner/sony.jpeg" class="d-block w-100" alt="...">
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="promo-card">
+                    <div>
+                        <img src="banner/sony1.jpeg" alt="">
+                    </div>
+                    <div>
+                        <img src="banner/airpode1.jpeg" alt="">
+                    </div>
+                </div>
+            </div>
+
+            <!-- =====================
+            "service-feature"
+            ======================= -->
+            <div class="service-feature" data-aos="fade" data-aos-duration="3000">
+
+                <div class="original">
+                    <i class="bi bi-shield-check"></i>
+                    <div class="text">
+                        <p>ផលិតផលដើម 100%</p>
+                        <span>ផលិតផលមានប្រភពច្បាស់លាស់</span>
+                    </div>
+                </div>
+
+                <div class="secure-payment">
+                    <i class="bi bi-credit-card"></i>
+                    <div class="text">
+                        <p>ការទូទាត់មានសុវត្ថិភាព</p>
+                        <span>ជម្រើសទូទាត់មានសុវត្ថិភាព</span>
+                    </div>
+                </div>
+
+                <div class="Warranty">
+                    <i class="bi bi-shield-check"></i>
+                    <div class="text">
+                        <p>ការធានា</p>
+                        <span>ការធានាផ្លូវការ</span>
+                    </div>
+                </div>
+
+                <div class="support">
+                    <i class="bi bi-headset"></i>
+                    <div class="text">
+                        <p>ជំនួយ 24/7</p>
+                        <span>យើងតែងតែរង់ចាំជួយអ្នក</span>
+                    </div>
+                </div>
+
+                <div class="Return">
+                    <i class="bi bi-arrow-return-left"></i>
+                    <div class="text">
+                        <p>ប្តូរ ឬប្រគល់ទំនិញវិញ</p>
+                        <span>ងាយស្រួល និងគ្មានភាពស្មុគស្មាញ</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!--
+            ====================
+             Categoris Product
+            ====================
+            -->
+            <h2 style="color: rgb(28, 28, 134); margin: 30px 0 20px 0; font-family: Koulen, sans-serif;" data-aos="fade" dura data-aos-duration="3000">ប្រភេទកាស
+            </h2>
+
+            <div class="model-product" data-aos="fade" dura data-aos-duration="3000">
+                <div class="model">
+                    <a href="" style="font-family: Khmer os battambang;">ប្រភេទទាំងអស់</a>
+                    <a href="#iphone">iPhone</a>
+                    <a href="#sony">Sony</a>
+                    <a href="#jbl">JBL</a>
+                </div>
+                <a href="" style="font-family: Khmer os battambang;">មើលទាំងអស់</a>
+            </div>
+            <div class="product" data-aos="fade-up" dura data-aos-duration="3000">
+
+                <!-- row 1 -->
+                <div class="product-card" data-aos="fade-up" dura data-aos-duration="3000" id="iphone">
+                    <div class="image">
+                        <img src="headphone/airpod 4_1.jpg" alt="">
+                    </div>
+                    <div class="dis">
+                        <h5>Airpod Pro</h5>
+                        <div class="color">
+                            <label for="">EU25</label>
+                            <label for="">BLACK/WHITE</label>
+                        </div>
+
+                        <!-- star -->
+                        <div class="star">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star"></i>
+                        </div>
+
+                        <div class="price-btn">
+                            <div class="price">
+                                <span>តម្លៃ</span>
+                                <h5>$159.00</h5>
+                            </div>
+                            <div class="my-btn">
+                                <button>បញ្ជាទិញ</button>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="" class="favorite">
+                        <span class="icon material-symbols-outlined">
+                            add_shopping_cart
+                        </span>
+                        <span>ដាក់ចូលកន្រ្តក</span>
+                    </a>
+
+                    <a href="" class="favor-heart">
+                        <span class="material-symbols-outlined">
+                            favorite
+                        </span>
+                    </a>
+                </div>
+
+                <div class="product-card" data-aos="fade-up" dura data-aos-duration="3000">
+                    <div class="image">
+                        <img src="headphone/airpod 4.jpg">
+                    </div>
+                    <div class="dis">
+                        <h5>aipode 4</h5>
+                        <div class="color">
+                            <label for="">EU26</label>
+                            <label for="">ORANGE/BLACK/WHITE</label>
+                        </div>
+
+                        <!-- star -->
+                        <div class="star">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-half"></i>
+                        </div>
+
+                        <div class="price-btn">
+                            <div class="price">
+                                <span>តម្លៃ</span>
+                                <h5>$129.00</h5>
+                            </div>
+                            <div class="my-btn">
+                                <button>បញ្ជាទិញ</button>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="" class="favorite">
+                        <span class="icon material-symbols-outlined">
+                            add_shopping_cart
+                        </span>
+                        <span>ដាក់ចូលកន្រ្តក</span>
+                    </a>
+
+                    <a href="" class="favor-heart">
+                        <span class="material-symbols-outlined">
+                            favorite
+                        </span>
+                    </a>
+                </div>
+
+                <div class="product-card" data-aos="fade-up" dura data-aos-duration="3000">
+                    <div class="image">
+                        <img src="headphone/airpod 5.jpg" alt="">
+                    </div>
+                    <div class="dis">
+                        <h5>Airpod 5</h5>
+                        <div class="color">
+                            <label for="">EU28</label>
+                            <label for="">BLACK/WHITE/BLUE</label>
+                        </div>
+
+                        <!-- star -->
+                        <div class="star">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star"></i>
+                            <i class="bi bi-star"></i>
+                        </div>
+
+                        <div class="price-btn">
+                            <div class="price">
+                                <span>តម្លៃ</span>
+                                <h5>$139.00</h5>
+                            </div>
+                            <div class="my-btn">
+                                <button>បញ្ជាទិញ</button>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="" class="favorite">
+                        <span class="icon material-symbols-outlined">
+                            add_shopping_cart
+                        </span>
+                        <span>ដាក់ចូលកន្រ្តក</span>
+                    </a>
+
+                    <a href="" class="favor-heart">
+                        <span class="material-symbols-outlined">
+                            favorite
+                        </span>
+                    </a>
+                </div>
+
+                <div class="product-card" data-aos="fade-up" dura data-aos-duration="3000">
+                    <div class="image">
+                        <img src="headphone/airpod pro.jpg" alt="">
+                    </div>
+                    <div class="dis">
+                        <h5>Airpode Pro</h5>
+                        <div class="color">
+                            <label for="">EU29</label>
+                            <label for="">BLACK/WHITE</label>
+                        </div>
+
+                        <!-- star -->
+                        <div class="star">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-half"></i>
+                            <i class="bi bi-star"></i>
+                        </div>
+
+                        <div class="price-btn">
+                            <div class="price">
+                                <span>តម្លៃ</span>
+                                <h5>$229.00</h5>
+                            </div>
+                            <div class="my-btn">
+                                <button>បញ្ជាទិញ</button>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="" class="favorite">
+                        <span class="icon material-symbols-outlined">
+                            add_shopping_cart
+                        </span>
+                        <span>ដាក់ចូលកន្រ្តក</span>
+                    </a>
+
+                    <a href="" class="favor-heart">
+                        <span class="material-symbols-outlined">
+                            favorite
+                        </span>
+                    </a>
+                </div>
+
+                <!-- row 2 -->
+                <div class="product-card" data-aos="fade-up" dura data-aos-duration="3000">
+                    <div class="image">
+                        <img src="headphone/airpod pro2.jpg" alt="">
+                    </div>
+                    <div class="dis">
+                        <h5>Airpod Pro2</h5>
+                        <div class="color">
+                            <label for="">EU30</label>
+                            <label for="">BLACK/GRAY</label>
+                        </div>
+
+                        <!-- star -->
+                        <div class="star">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star"></i>
+                        </div>
+
+                        <div class="price-btn">
+                            <div class="price">
+                                <span>តម្លៃ</span>
+                                <h5>$99.00</h5>
+                            </div>
+                            <div class="my-btn">
+                                <button>បញ្ជាទិញ</button>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="" class="favorite">
+                        <span class="icon material-symbols-outlined">
+                            add_shopping_cart
+                        </span>
+                        <span>ដាក់ចូលកន្រ្តក</span>
+                    </a>
+
+                    <a href="" class="favor-heart">
+                        <span class="material-symbols-outlined">
+                            favorite
+                        </span>
+                    </a>
+                </div>
+
+                <div class="product-card" data-aos="fade-up" dura data-aos-duration="3000">
+                    <div class="image">
+                        <img src="headphone/airpod pro2_1.jpg" alt="">
+                    </div>
+                    <div class="dis">
+                        <h5>Airpod Pro2</h5>
+                        <div class="color">
+                            <label for="">EU31</label>
+                            <label for="">ORANGE/BLACK/WHITE</label>
+                        </div>
+
+                        <!-- star -->
+                        <div class="star">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-half"></i>
+                        </div>
+
+                        <div class="price-btn">
+                            <div class="price">
+                                <span>តម្លៃ</span>
+                                <h5>$109.00</h5>
+                            </div>
+                            <div class="my-btn">
+                                <button>បញ្ជាទិញ</button>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="" class="favorite">
+                        <span class="icon material-symbols-outlined">
+                            add_shopping_cart
+                        </span>
+                        <span>ដាក់ចូលកន្រ្តក</span>
+                    </a>
+
+                    <a href="" class="favor-heart">
+                        <span class="material-symbols-outlined">
+                            favorite
+                        </span>
+                    </a>
+                </div>
+
+                <div class="product-card" data-aos="fade-up" dura data-aos-duration="3000">
+                    <div class="image">
+                        <img src="headphone/airpod pro_black.jpg" alt="">
+                    </div>
+                    <div class="dis">
+                        <h5>Iphone 13 Pro</h5>
+                        <div class="color">
+                            <label for="">EU30</label>
+                            <label for="">BLACK/WHITE</label>
+                        </div>
+
+                        <!-- star -->
+                        <div class="star">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star"></i>
+                            <i class="bi bi-star"></i>
+                        </div>
+
+                        <div class="price-btn">
+                            <div class="price">
+                                <span>តម្លៃ</span>
+                                <h5>$119.00</h5>
+                            </div>
+                            <div class="my-btn">
+                                <button>បញ្ជាទិញ</button>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="" class="favorite">
+                        <span class="icon material-symbols-outlined">
+                            add_shopping_cart
+                        </span>
+                        <span>ដាក់ចូលកន្រ្តក</span>
+                    </a>
+
+                    <a href="" class="favor-heart">
+                        <span class="material-symbols-outlined">
+                            favorite
+                        </span>
+                    </a>
+                </div>
+
+                <div class="product-card" data-aos="fade-up" dura data-aos-duration="3000">
+                    <div class="image">
+                        <img src="headphone/aipode max.jpg" alt="">
+                    </div>
+                    <div class="dis">
+                        <h5>Airpode Max</h5>
+                        <div class="color">
+                            <label for="">EU31</label>
+                            <label for="">BLACK/WHITE</label>
+                        </div>
+
+                        <!-- star -->
+                        <div class="star">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-half"></i>
+                            <i class="bi bi-star"></i>
+                        </div>
+
+                        <div class="price-btn">
+                            <div class="price">
+                                <span>តម្លៃ</span>
+                                <h5>$599.00</h5>
+                            </div>
+                            <div class="my-btn">
+                                <button>បញ្ជាទិញ</button>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="" class="favorite">
+                        <span class="icon material-symbols-outlined">
+                            add_shopping_cart
+                        </span>
+                        <span>ដាក់ចូលកន្រ្តក</span>
+                    </a>
+
+                    <a href="" class="favor-heart">
+                        <span class="material-symbols-outlined">
+                            favorite
+                        </span>
+                    </a>
+                </div>
+
+                <!-- row 3 -->
+                <div class="product-card" data-aos="fade-up" dura data-aos-duration="3000">
+                    <div class="image">
+                        <img src="headphone/air pro max.jpg" alt="">
+                    </div>
+                    <div class="dis">
+                        <h5>Airpod Pro Max</h5>
+                        <div class="color">
+                            <label for="">EU32</label>
+                            <label for="">BLACK/WHITE</label>
+                        </div>
+
+                        <!-- star -->
+                        <div class="star">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star"></i>
+                        </div>
+
+                        <div class="price-btn">
+                            <div class="price">
+                                <span>តម្លៃ</span>
+                                <h5>$399.00</h5>
+                            </div>
+                            <div class="my-btn">
+                                <button>បញ្ជាទិញ</button>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="" class="favorite">
+                        <span class="icon material-symbols-outlined">
+                            add_shopping_cart
+                        </span>
+                        <span>ដាក់ចូលកន្រ្តក</span>
+                    </a>
+
+                    <a href="" class="favor-heart">
+                        <span class="material-symbols-outlined">
+                            favorite
+                        </span>
+                    </a>
+                </div>
+
+                <div class="product-card" data-aos="fade-up" dura data-aos-duration="3000">
+                    <div class="image">
+                        <img src="headphone/Airmax ANC.jpg" alt="">
+                    </div>
+                    <div class="dis">
+                        <h5>Air Max ANC</h5>
+                        <div class="color">
+                            <label for="">EU33</label>
+                            <label for="">ORANGE/BLACK/WHITE</label>
+                        </div>
+
+                        <!-- star -->
+                        <div class="star">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-half"></i>
+                        </div>
+
+                        <div class="price-btn">
+                            <div class="price">
+                                <span>តម្លៃ</span>
+                                <h5>$699.00</h5>
+                            </div>
+                            <div class="my-btn">
+                                <button>បញ្ជាទិញ</button>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="" class="favorite">
+                        <span class="icon material-symbols-outlined">
+                            add_shopping_cart
+                        </span>
+                        <span>ដាក់ចូលកន្រ្តក</span>
+                    </a>
+
+                    <a href="" class="favor-heart">
+                        <span class="material-symbols-outlined">
+                            favorite
+                        </span>
+                    </a>
+                </div>
+
+                <div class="product-card" data-aos="fade-up" dura data-aos-duration="3000" id="sony">
+                    <div class="image">
+                        <img src="headphone/sony bose.jpg">
+                    </div>
+                    <div class="dis">
+                        <h5>Sony Quitcomfire</h5>
+                        <div class="color">
+                            <label for="">EU34</label>
+                            <label for="">BLACK/WHITE</label>
+                        </div>
+
+                        <!-- star -->
+                        <div class="star">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star"></i>
+                            <i class="bi bi-star"></i>
+                        </div>
+
+                        <div class="price-btn">
+                            <div class="price">
+                                <span>តម្លៃ</span>
+                                <h5>$100.00</h5>
+                            </div>
+                            <div class="my-btn">
+                                <button>បញ្ជាទិញ</button>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="" class="favorite">
+                        <span class="icon material-symbols-outlined">
+                            add_shopping_cart
+                        </span>
+                        <span>ដាក់ចូលកន្រ្តក</span>
+                    </a>
+
+                    <a href="" class="favor-heart">
+                        <span class="material-symbols-outlined">
+                            favorite
+                        </span>
+                    </a>
+                </div>
+
+                <div class="product-card" data-aos="fade-up" dura data-aos-duration="3000">
+                    <div class="image">
+                        <img src="headphone/sony cmf.jpg" alt="">
+                    </div>
+                    <div class="dis">
+                        <h5>Sony CMF</h5>
+                        <div class="color">
+                            <label for="">EU35</label>
+                            <label for="">BLACK/WHITE</label>
+                        </div>
+
+                        <!-- star -->
+                        <div class="star">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-half"></i>
+                            <i class="bi bi-star"></i>
+                        </div>
+
+                        <div class="price-btn">
+                            <div class="price">
+                                <span>តម្លៃ</span>
+                                <h5>$199.00</h5>
+                            </div>
+                            <div class="my-btn">
+                                <button>បញ្ជាទិញ</button>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="" class="favorite">
+                        <span class="icon material-symbols-outlined">
+                            add_shopping_cart
+                        </span>
+                        <span>ដាក់ចូលកន្រ្តក</span>
+                    </a>
+
+                    <a href="" class="favor-heart">
+                        <span class="material-symbols-outlined">
+                            favorite
+                        </span>
+                    </a>
+                </div>
+                
+                <!-- row 4 -->
+                <div class="product-card" data-aos="fade-up" dura data-aos-duration="3000">
+                    <div class="image">
+                        <img src="headphone/sonywf-c510.jpg" alt="">
+                    </div>
+                    <div class="dis">
+                        <h5>Sony WF-C510</h5>
+                        <div class="color">
+                            <label for="">EU36</label>
+                            <label for="">BLACK/WHITE</label>
+                        </div>
+
+                        <!-- star -->
+                        <div class="star">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star"></i>
+                        </div>
+
+                        <div class="price-btn">
+                            <div class="price">
+                                <span>តម្លៃ</span>
+                                <h5>$145.00</h5>
+                            </div>
+                            <div class="my-btn">
+                                <button>បញ្ជាទិញ</button>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="" class="favorite">
+                        <span class="icon material-symbols-outlined">
+                            add_shopping_cart
+                        </span>
+                        <span>ដាក់ចូលកន្រ្តក</span>
+                    </a>
+
+                    <a href="" class="favor-heart">
+                        <span class="material-symbols-outlined">
+                            favorite
+                        </span>
+                    </a>
+                </div>
+
+                <div class="product-card" data-aos="fade-up" dura data-aos-duration="3000">
+                    <div class="image">
+                        <img src="headphone/sony massive base.jpg" alt="">
+                    </div>
+                    <div class="dis">
+                        <h5>Sony WL-ULT900N</h5>
+                        <div class="color">
+                            <label for="">EU36</label>
+                            <label for="">ORANGE/BLACK/WHITE</label>
+                        </div>
+
+                        <!-- star -->
+                        <div class="star">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-half"></i>
+                        </div>
+
+                        <div class="price-btn">
+                            <div class="price">
+                                <span>តម្លៃ</span>
+                                <h5>$199.00</h5>
+                            </div>
+                            <div class="my-btn">
+                                <button>បញ្ជាទិញ</button>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="" class="favorite">
+                        <span class="icon material-symbols-outlined">
+                            add_shopping_cart
+                        </span>
+                        <span>ដាក់ចូលកន្រ្តក</span>
+                    </a>
+
+                    <a href="" class="favor-heart">
+                        <span class="material-symbols-outlined">
+                            favorite
+                        </span>
+                    </a>
+                </div>
+
+                <div class="product-card" data-aos="fade-up" dura data-aos-duration="3000">
+                    <div class="image">
+                        <img src="headphone/sony noise.jpg" alt="">
+                    </div>
+                    <div class="dis">
+                        <h5>Sony Noise</h5>
+                        <div class="color">
+                            <label for="">EU37</label>
+                            <label for="">BLACK/WHITE</label>
+                        </div>
+
+                        <!-- star -->
+                        <div class="star">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star"></i>
+                            <i class="bi bi-star"></i>
+                        </div>
+
+                        <div class="price-btn">
+                            <div class="price">
+                                <span>តម្លៃ</span>
+                                <h5>$115.00</h5>
+                            </div>
+                            <div class="my-btn">
+                                <button>បញ្ជាទិញ</button>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="" class="favorite">
+                        <span class="icon material-symbols-outlined">
+                            add_shopping_cart
+                        </span>
+                        <span>ដាក់ចូលកន្រ្តក</span>
+                    </a>
+
+                    <a href="" class="favor-heart">
+                        <span class="material-symbols-outlined">
+                            favorite
+                        </span>
+                    </a>
+                </div>
+
+                <div class="product-card" data-aos="fade-up" dura data-aos-duration="3000">
+                    <div class="image">
+                        <img src="headphone/sony wh-1000xm6.jpg" alt="">
+                    </div>
+                    <div class="dis">
+                        <h5>Sony WH-1000M6</h5>
+                        <div class="color">
+                            <label for="">EU38</label>
+                            <label for="">BLACK/WHITE</label>
+                        </div>
+
+                        <!-- star -->
+                        <div class="star">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-half"></i>
+                            <i class="bi bi-star"></i>
+                        </div>
+
+                        <div class="price-btn">
+                            <div class="price">
+                                <span>តម្លៃ</span>
+                                <h5>$299.00</h5>
+                            </div>
+                            <div class="my-btn">
+                                <button>បញ្ជាទិញ</button>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="" class="favorite">
+                        <span class="icon material-symbols-outlined">
+                            add_shopping_cart
+                        </span>
+                        <span>ដាក់ចូលកន្រ្តក</span>
+                    </a>
+
+                    <a href="" class="favor-heart">
+                        <span class="material-symbols-outlined">
+                            favorite
+                        </span>
+                    </a>
+                </div>
+
+                <!-- row 5 -->
+                <div class="product-card" data-aos="fade-up" dura data-aos-duration="3000" id="jbl">
+                    <div class="image">
+                        <img src="headphone/jbl tune 730bt.jpg" alt="">
+                    </div>
+                    <div class="dis">
+                        <h5>JBL Tune 730BT</h5>
+                        <div class="color">
+                            <label for="">EU40</label>
+                            <label for="">BLACK/WHITE</label>
+                        </div>
+
+                        <!-- star -->
+                        <div class="star">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star"></i>
+                        </div>
+
+                        <div class="price-btn">
+                            <div class="price">
+                                <span>តម្លៃ</span>
+                                <h5>$149.00</h5>
+                            </div>
+                            <div class="my-btn">
+                                <button>បញ្ជាទិញ</button>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="" class="favorite">
+                        <span class="icon material-symbols-outlined">
+                            add_shopping_cart
+                        </span>
+                        <span>ដាក់ចូលកន្រ្តក</span>
+                    </a>
+
+                    <a href="" class="favor-heart">
+                        <span class="material-symbols-outlined">
+                            favorite
+                        </span>
+                    </a>
+                </div>
+
+                <div class="product-card" data-aos="fade-up" dura data-aos-duration="3000">
+                    <div class="image">
+                        <img src="headphone/JBL 230NC.jpg" alt="">
+                    </div>
+                    <div class="dis">
+                        <h5>JBL 230NC</h5>
+                        <div class="color">
+                            <label for="">EU41</label>
+                            <label for="">ORANGE/BLACK/WHITE</label>
+                        </div>
+
+                        <!-- star -->
+                        <div class="star">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-half"></i>
+                        </div>
+
+                        <div class="price-btn">
+                            <div class="price">
+                                <span>តម្លៃ</span>
+                                <h5>$199.00</h5>
+                            </div>
+                            <div class="my-btn">
+                                <button>បញ្ជាទិញ</button>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="" class="favorite">
+                        <span class="icon material-symbols-outlined">
+                            add_shopping_cart
+                        </span>
+                        <span>ដាក់ចូលកន្រ្តក</span>
+                    </a>
+
+                    <a href="" class="favor-heart">
+                        <span class="material-symbols-outlined">
+                            favorite
+                        </span>
+                    </a>
+                </div>
+
+                <div class="product-card" data-aos="fade-up" dura data-aos-duration="3000">
+                    <div class="image">
+                        <img src="headphone/jbl headset.jpg" alt="">
+                    </div>
+                    <div class="dis">
+                        <h5>JBL Headset</h5>
+                        <div class="color">
+                            <label for="">EU37</label>
+                            <label for="">BLACK/WHITE</label>
+                        </div>
+
+                        <!-- star -->
+                        <div class="star">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star"></i>
+                            <i class="bi bi-star"></i>
+                        </div>
+
+                        <div class="price-btn">
+                            <div class="price">
+                                <span>តម្លៃ</span>
+                                <h5>$80.00</h5>
+                            </div>
+                            <div class="my-btn">
+                                <button>បញ្ជាទិញ</button>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="" class="favorite">
+                        <span class="icon material-symbols-outlined">
+                            add_shopping_cart
+                        </span>
+                        <span>ដាក់ចូលកន្រ្តក</span>
+                    </a>
+
+                    <a href="" class="favor-heart">
+                        <span class="material-symbols-outlined">
+                            favorite
+                        </span>
+                    </a>
+                </div>
+
+                <div class="product-card" data-aos="fade-up" dura data-aos-duration="3000">
+                    <div class="image">
+                        <img src="headphone/jbl tune flex.jpg" alt="">
+                    </div>
+                    <div class="dis">
+                        <h5>JBL Tune Flex</h5>
+                        <div class="color">
+                            <label for="">EU38</label>
+                            <label for="">BLACK/WHITE</label>
+                        </div>
+
+                        <!-- star -->
+                        <div class="star">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-half"></i>
+                            <i class="bi bi-star"></i>
+                        </div>
+
+                        <div class="price-btn">
+                            <div class="price">
+                                <span>តម្លៃ</span>
+                                <h5>$149.00</h5>
+                            </div>
+                            <div class="my-btn">
+                                <button>បញ្ជាទិញ</button>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="" class="favorite">
+                        <span class="icon material-symbols-outlined">
+                            add_shopping_cart
+                        </span>
+                        <span>ដាក់ចូលកន្រ្តក</span>
+                    </a>
+
+                    <a href="" class="favor-heart">
+                        <span class="material-symbols-outlined">
+                            favorite
+                        </span>
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- footer -->
+            <div class="my-footer">
+                <div class="logo">
+                    <div>
+                        <div class="image">
+                            <img src="PIC/logo2.png" alt="">
+                        </div>
+
+                        <div class="dis">
+                            <p>
+                                HF-STORE ជាហាងលក់ឧបករណ៍បច្ចេកវិទ្យាដែលផ្តល់ជូន
+                                កុំព្យូទ័រយួរដៃ ទូរស័ព្ទដៃ កាសស្តាប់ត្រចៀក
+                                និងគ្រឿងបន្លាស់ដែលមានគុណភាពខ្ពស់
+                                ក្នុងតម្លៃសមរម្យ។ យើងប្តេជ្ញាផ្តល់ជូន
+                                ផលិតផលសុទ្ធ និងសេវាកម្មល្អបំផុតដល់អតិថិជន។
+                            </p>
+                        </div>
+
+                        <div class="icon">
+                            <a href="https://www.facebook.com/share/1CvpWdTc1j/?mibextid=wwXIfr"><i
+                                    class="bi bi-facebook"></i></a>
+                            <a href="https://www.instagram.com/hafisly002?igsh=MXNpaTh1NWQ4MXRrdA%3D%3D&utm_source=qr"><i class="bi bi-instagram"></i></a>
+                            <a href=""><i class="bi bi-twitter-x"></i></a>
+                            <a href=""><i class="bi bi-google"></i></a>
+                            <a href="https://t.me/hafis_ly"><i class="bi bi-telegram"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="detail-info">
+
+                    <div class="type">
+                        <h5>ប្រភេទផលិតផល</h5>
+                        <a href="laptop-kh.html">
+                            <p>កុំព្យូទ័រយួរដៃ</p>
+                        </a>
+                        <a href="phone-kh.html">
+                            <p>ទូរស័ព្ទដៃ</p>
+                        </a>
+                        <a href="headphone-kh.html">
+                            <p>កាសស្តាប់ត្រចៀក</p>
+                        </a>
+                    </div>
+
+                    <div class="type">
+                        <h5>សេវាកម្មអតិថិជន</h5>
+                        <p>របៀបទិញទំនិញ</p>
+                        <p>ការធានាផលិតផល</p>
+                        <p>ការប្តូរ និងការត្រឡប់ទំនិញ</p>
+                        <p>វិធីសាស្ត្រទូទាត់</p>
+                    </div>
+
+                    <div class="type">
+                        <h5>ទំនាក់ទំនង</h5>
+                        <a href="https://maps.app.goo.gl/uLwNeN6PotnV2u5m8">
+                            <p><i class="bi bi-geo-alt-fill"></i> ភ្នំពេញ ប្រទេសកម្ពុជា</p>
+                        </a>
+
+                        <p><i class="bi bi-telephone-fill"></i> +855 96 418 9592</p>
+
+                        <a href="mailto:fizzly40@gmail.com" style="font-family: sans-serif;">
+                            <p><i class="bi bi-envelope-fill"></i> fizzly40@gmail.com</p>
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+            <hr size="1" color="black">
+
+            <div class="copyright" style="font-family: khmer os battambang;">
+                <span style="font-family: sans-serif;">© 2026 HF-STORE I</span> រក្សាសិទ្ធិគ្រប់យ៉ាង។ | រចនា និងអភិវឌ្ឍដោយនិស្សិត
+                <span style="font-family: Khmer os Moul;">លី ហាហ្វីស</span>
+            </div>
+        </div>
+        <br><br><br>
+
+        <!-- AOS animation -->
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+        <script>
+            AOS.init({
+                once: true
+            });
+        </script>
+
+        <!-- bootsrap -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
+</body>
+
+</html>
